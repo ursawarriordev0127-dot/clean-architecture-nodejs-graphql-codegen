@@ -4,6 +4,9 @@
   "main": "index.js",
   "author": "suzukalight <mail@mkubara.com>",
   "license": "MIT",
+  "dependencies": {
+    "common": "*"
+  },
   "jest": {
     "moduleFileExtensions": [
       "ts",
