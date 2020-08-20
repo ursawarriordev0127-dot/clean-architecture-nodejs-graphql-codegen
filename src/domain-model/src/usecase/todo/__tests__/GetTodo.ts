@@ -25,7 +25,7 @@ const setup = async () => {
 };
 
 describe('GetTodoInteractor', () => {
-  it('リクエストを処理し、ユーザを取得できた', async () => {
+  it('リクエストを処理し、エンティティを取得できた', async () => {
     const { todoId, interactor, presenter } = await setup();
 
     await interactor.handle(todoId);
